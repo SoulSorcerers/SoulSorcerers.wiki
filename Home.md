@@ -1,15 +1,1 @@
-SoulSorcerers is a CCG based on many aspects of different games with extra twists around every corner.  The aim of the game, as with any CCG is to eliminate your opponent through a mixture of weapons, spells and powerful minions.  The game adds new mechanics not only to the cards but to the CCG aspect itself, providing what is known as the "Duelling Phase" - a new concept which at first may seem overwhelming, but as you grow accustomed to it, is a powerful aspect to the game.
-
-At the start of the game each user is presented with 2 decks; a minions deck and a utilities deck.  The minion deck which you are presented with is what your opponent has put together and aims to utilise to create a powerful presence on the board, while rewarding them with buffs, effects and gold for extra utilities.  Your opponent is also given your deck; so although you know the inner workings, the exact timing of each card is all down to the will of your enemy.
-
-After the mulligan phase is complete you will then experience the "Duelling Phase".  If your opponent has a minion which has a cost of less than or equal to the current turn number, they must set it for you to face in the hope that it will aid them in whittling down your health bar.  As you do the same you must consider whether or not the opponent has a fresh way of dealing with it, if it will help them to afford a spell to clear your own minion, or whether it will aid you on your path to glory.
-
-The duel will go ahead and you will face the minion your opponent has provided you with.  If you have defeated enemies previously you may have pillaged gold to play either spells or weapons to help you to take down the minion.  You will need to consider more than just how much damage **you** take in order to have the minion summon down onto your board, but also how much health the minion has.  Any minion which you defeat will be summoned onto your board with the stats it had just before it died.  If you have dealt 5 damage to a 5 health minion, for example, it will summon onto your board with all 5 health that it originally had. However, if you had to waltz your way around killing it, dealing 3 with your first hit, and 2 with your last, it will summon as a measly 2 health creature.  This is a major part of the game since it will define your board with which you aim to overwhelm your foe.
-
-Once both sorcerers have completed the duel the "Board Phase" begins.  Here you must first declare any attackers which you may wish to push damage to your enemy's sorcerer with.  After this you have a chance to play weapons or spells (from your Utilities Deck) with which to take down members of your opponent's board.  The final stage is to declare those on your side of the board which will block the damage that attacking minions had planned for you.
-
-The player that manages to leave their opponent on 0 hero or less, will claim victory, the loser left questioning where it all went wrong.
-
-If you need any more information to do with any of these phases of the game or the minions in question feel free to consult the rest of the Wiki or ask any direct questions on our Twitter page @SoulSorcerers.
-
-Good luck out there!
+n/a
